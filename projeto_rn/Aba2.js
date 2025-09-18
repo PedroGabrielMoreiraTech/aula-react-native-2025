@@ -1,10 +1,10 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 
-export default function Tela1() {
+export default function Aba2() {
   return (
     <View style={styles.container}>
-      <Text>Open up Tela1.js to start working on your Tela1!</Text>
+      <Text>Open up Aba2.js to start working on your Aba2!</Text>
       <StatusBar style="auto" />
     </View>
   );
